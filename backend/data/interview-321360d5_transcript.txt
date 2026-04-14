@@ -1,0 +1,67 @@
+Interviewer: Hello sohel, I am your JobGenesis AI interviewer. I've reviewed your resume. Let's get started. Are you ready?
+Candidate: Yes.
+Interviewer: You've worked on the JOBGENISIS project, which uses isolated-vm for secure code execution sandboxing. How does isolated-vm prevent Remote Code Execution (RCE) vulnerabilities in your system?
+Candidate: I don't know.
+Interviewer: Isolated-vm is a sandboxing solution. Let's move on. In your RUPDHARI project, you used React for the frontend and Supabase for backend services. How do you handle state management in your React application, especially when dealing with real-time updates from Supabase?
+Candidate: I don't know.
+Interviewer: State management can be complex. You also worked on the FE-BE Autonomous Backend Generator project. Can you explain the basics of how your static-analysis pipeline infers routes and data schemas from frontend code, and what limitations you've encountered with this approach?
+Candidate: Okay. I don't know.
+Interviewer: Let's try something different. You've listed Java and Python as programming skills. Write a simple Java function to reverse a singly linked list, and explain the time and space complexity of your solution.
+Candidate: I don't have an environment to code.
+Interviewer: Right. Describe the high-level steps to reverse a singly linked list in Java, focusing on the algorithm rather than the exact code. What data structures would you use, and how would you handle edge cases like an empty list or a list with a single node?
+Candidate: K. For linked list,
+Interviewer: It seems like you started
+Candidate: I will use ArrayList.
+Interviewer: ArrayList isn't typically used to reverse a linked list. A linked list is a data structure with nodes that point to each other. To reverse a linked list, you would usually iterate through the list and update the node pointers. Can you think of a way to keep track of the previous node as you iterate, so you can update the pointers correctly?
+Candidate: Yep.
+Interviewer: Can you walk me through the steps you would take to reverse a linked list, using the previous node concept? What would you do with the head of the list once it's reversed?
+Candidate: Then I will point the address node to
+Interviewer: It seems like you're on the right track, but you didn't finish your thought. When reversing a linked list, you would typically update the "next" pointer of each node to point to the previous node. So, if you have a node with a "next" pointer, you would update it to point to the previous node. Can you complete the thought and explain what happens to the original "next" pointer and the head of the list?
+Candidate: I would like to terminate the interview.
+Interviewer: I'll conclude the interview here. Thank you for your time, sohel. If you have any questions or need feedback on your performance, feel free to ask. Otherwise, we'll review your interview and be in touch soon.
+Candidate: I want a detailed skill gap analysis for
+Candidate: my skills.
+Interviewer: Based on our conversation, here's a detailed skill gap analysis for you:
+
+**Programming Skills:**
+
+* Java: You mentioned Java as one of your skills, but when asked to write a simple function to reverse a linked list, you didn't provide a clear answer. It seems like you may need to brush up on your Java fundamentals, particularly with data structures like linked lists.
+* Python: Although you listed Python as a skill, we didn't discuss it in depth during the interview. However, your experience with Python might be limited to basic syntax and data structures, as you didn't demonstrate advanced problem-solving skills.
+
+**Data Structures and Algorithms:**
+
+* Linked Lists: You struggled to explain how to reverse a linked list, which is a fundamental data structure in computer science. You may need to review the basics of linked lists, including insertion, deletion, and traversal.
+* Problem-Solving: Throughout the interview, you seemed to lack confidence in solving problems, often responding with "I don't know." This may indicate a need to practice solving problems on platforms like LeetCode, HackerRank, or CodeForces.
+
+**Web Development:**
+
+* React: Although you mentioned using React in your RUPDHARI project, you didn't demonstrate a clear understanding of state management, routing, or other key concepts in React.
+* Node.js and Express: You listed Node.js and Express as skills, but we didn't discuss them in depth. However, your experience with these technologies might be limited, as you didn't demonstrate advanced knowledge of backend development.
+
+**Databases:**
+
+* MongoDB: You mentioned using MongoDB in your JOBGENISIS project, but we didn't discuss database design, querying, or optimization. You may need to review the basics of MongoDB and NoSQL databases.
+
+**Other Skills:**
+
+* Communication: Throughout the interview, you seemed to struggle with articulating your thoughts and explaining technical concepts. This may indicate a need to work on your communication skills, particularly in a technical context.
+* Problem-Solving Under Pressure: The interview format can be intense, and it's essential to be able to think critically and solve problems under pressure. You may need to practice solving problems in a timed environment to improve your skills.
+
+**Recommendations:**
+
+1. Review the basics of Java, Python, and data structures like linked lists.
+2. Practice solving problems on platforms like LeetCode, HackerRank, or CodeForces.
+3. Focus on developing your problem-solving skills, particularly under pressure.
+4. Improve your communication
+Candidate: Hey. Hey. Hey. I have a doubt.
+Interviewer: What's your doubt?
+Candidate: How should I solve problems in lead code?
+Interviewer: To solve problems
+Candidate: Like, there are different different
+Candidate: there are different different formats for different different companies. How should I write?
+Interviewer: You're referring to the fact that different companies may have different problem formats and expectations on platforms like LeetCode. 
+
+To approach this, I'd recommend the following:
+
+1. **Read the problem statement carefully**: Understand the problem, its constraints,
+Candidate: Image.

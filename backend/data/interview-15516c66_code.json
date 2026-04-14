@@ -1,0 +1,6 @@
+{
+  "sender": "candidate-30b3e8f0",
+  "timestamp": "2026-04-13T14:38:11.653Z",
+  "file": "shared_workspace.ts",
+  "code": "// Problem: Two Sum (TypeScript)\n// Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.\n// Implement `twoSum(nums: number[], target: number): number[]` with O(n) time complexity.\n\nfunction twoSum(nums: number[], target: number): number[] {\n  // Your implementation here\n  return [];\n}\n"
+}

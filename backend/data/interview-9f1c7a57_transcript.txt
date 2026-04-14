@@ -1,0 +1,21 @@
+Interviewer: Hello sohel, I am your JobGenesis AI interviewer. I've reviewed your resume. Let's get started. Are you ready?
+Candidate: Yes. I'm
+Candidate: ready.
+Interviewer: In the JOB GENESIS project, you used React, TypeScript, Vite, Tailwind CSS, and shadcn-ui. Can you explain the architecture of the frontend, and how you handled state management?
+Candidate: Don't know.
+Interviewer: Let's break it down. In your JOB GENESIS project, you were the Project Lead. Can you walk me through how you designed the database schema for the platform, specifically for storing candidate information and company hiring blueprints?
+Candidate: Yeah. I have used
+Candidate: white React JS
+Candidate: and some weird code terminal like Monaco Editor, And, also, I have integrated it to Gemini
+Candidate: chatbot for interview assistance and also
+Candidate: a coding enrollment also
+Candidate: set of questions where you can write the exam based on your role and your company selection.
+Interviewer: That's a good start. So, you've used React JS and integrated it with Monaco Editor for coding enrollment. You've also integrated Gemini chatbot for interview assistance. 
+
+Let's dive deeper into the database design. Since you used MongoDB, can you explain how you modeled the schema for storing candidate information, company data, and the hiring workflow? Specifically, how did you handle relationships between these entities?
+Candidate: I don't know. I want to terminate this interview.
+Interviewer: I understand that the interview may be challenging. However, I want to give you an opportunity to showcase your skills. If you're not ready to proceed, I can offer a brief break or reschedule for another time. But if you'd like to terminate, please confirm, and I'll end the interview. 
+
+Please confirm: Are you sure you want to terminate the interview?
+Candidate: Yes.
+Interviewer: The interview is terminated. Thank you for your time, sohel. I appreciate the opportunity to have spoken with you. Good luck with your future endeavors.

@@ -1,0 +1,13 @@
+Interviewer: Hello sohel, I am your JobGenesis AI interviewer. I've reviewed your resume. Let's get started. Are you ready?
+Candidate: Yes.
+Interviewer: I'll ask a mix of behavioral and technical questions.
+
+For your JOBGENISIS project, which involves building a recruitment platform utilizing ML and computer vision, how did you design the ML-based resume parsing and skill evaluation systems, specifically the Gemini/Groq APIs integration?
+Candidate: Hello?
+Interviewer: You seem to be waiting for something. As your interviewer, I'll provide context. You're currently being asked about the architecture and implementation details of the ML-based resume parsing and skill evaluation systems in your JOBGENISIS project.
+
+Please provide a brief overview of the system's design and the role of Gemini/Groq APIs in this context.
+Candidate: I don't know.
+Interviewer: No worries, let's start fresh.
+
+To help you better answer, can you recall any specific components or technologies related to the Gemini/Groq APIs that you used in your project?

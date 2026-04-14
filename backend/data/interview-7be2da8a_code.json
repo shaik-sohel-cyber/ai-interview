@@ -1,0 +1,6 @@
+{
+  "sender": "tool-publisher",
+  "timestamp": "2026-04-13T14:34:48.346349",
+  "file": "shared_workspace.ts",
+  "code": "// automated test: second send to trigger agent"
+}

@@ -1,0 +1,2 @@
+Candidate: Hello.
+Interviewer: Hello Sohel, thanks for joining the interview today. I'd like to start by discussing your project, Job Genesis. Can you explain the architecture of the AI-driven job eligibility platform, specifically how the React frontend interacts with the Node.js backend and MongoDB database?

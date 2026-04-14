@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+livekit
+livekit-agents
+livekit-plugins-google
+livekit-plugins-deepgram
+livekit-plugins-cartesia
+livekit-plugins-silero
+torch==2.11.0
+TTS==0.22.0
+pyttsx3
+python-multipart
+python-dotenv
+PyMuPDF
+pydantic
+google-generativeai
+google-genai
+
+# On Windows, install the eSpeak NG system package so Coqui TTS can phonemize text.
